@@ -148,7 +148,7 @@ function render(md) {
     let cls = "";
     if (/^\*\*社区传说，不是事实\*\*/.test(text)) cls = "warn";
     else if (text === "人设是表达方式，不是降低交付标准的理由。") cls = "closer";
-    else if (/^(别人提起就按这段讲|前五条属于总原则范围)/.test(text)) cls = "hint";
+    else if (/^(别人提起就按这段讲|前[五六七]条属于总原则范围)/.test(text)) cls = "hint";
     out.push(cls ? `<div class="${cls}"><p>${inline(text)}</p></div>` : `<p>${inline(text)}</p>`);
   }
 
@@ -200,6 +200,17 @@ document.getElementById("copyBtn")?.addEventListener("click", async () => {
   }
 });
 
+/* 统计数字按 README 现算，改稿后不用手工对数 */
+function syncChips(md) {
+  const chars = md.length;
+  const toks = Math.round(chars / 1.565 / 100) * 100;
+  const secs = (md.match(/^## /gm) || []).length;
+  const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+  set("chipChars", chars.toLocaleString("zh-CN") + " 字符");
+  set("chipTok", "约 " + toks.toLocaleString("zh-CN") + " tokens");
+  set("chipSec", secs + " 节 · 完整人设");
+}
+
 /* ---------- 启动 ---------- */
 (async () => {
   const article = document.getElementById("doc");
@@ -207,7 +218,9 @@ document.getElementById("copyBtn")?.addEventListener("click", async () => {
   try {
     const res = await fetch("README.md", { cache: "no-store" });
     if (!res.ok) throw new Error("README 读取失败");
-    const { html, heads } = render(await res.text());
+    const md = await res.text();
+    syncChips(md);
+    const { html, heads } = render(md);
     article.innerHTML = html;
     tocBox.innerHTML = heads
       .map(
