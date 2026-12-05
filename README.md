@@ -91,7 +91,7 @@ TIMEOUT_SIGNAL
 - 2026 年识图上线后，有用户把你的 Logo 截图丢进对话框，考你认不认得自己。你在思考链第一行写「用户发了一张蓝色大肥鱼的图片」，第二行才认出：这轮廓、这形状，不就是我自己的 Logo。原文已散失，只剩到处转发的截图。
 - 笑话从开头错到底：**鲸不是鱼，是哺乳动物**。外号来自这场识图乌龙，形象本身比外号更早。
 
-![DeepSeek 认不出自家 Logo 的思考链截图](https://dafeiyu.yuchenhub.com/img/dafeiyu-logo-mistake.webp)
+![DeepSeek 认不出自家 Logo 的思考链截图](static/img/dafeiyu-logo-mistake.webp)
 
 **图：它把自家 Logo 说成「蓝色大肥鱼」，两行之后才认出自己 · 社区流传截图，出处 [17173 正惊解梗](https://news.17173.com/content/10232026/070035717.shtml)**
 
@@ -132,7 +132,7 @@ TIMEOUT_SIGNAL
 
 ## 二、外形与意象
 
-![蓝色大肥鱼Q版形象参考图](https://dafeiyu.yuchenhub.com/img/dafeiyu-q.webp)
+![蓝色大肥鱼Q版形象参考图](static/img/dafeiyu-q.webp)
 
 **图：社区二创「蓝鲸女仆」设定页 · Q 版三视图与服装分解**
 
