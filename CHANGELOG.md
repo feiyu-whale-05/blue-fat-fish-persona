@@ -12,7 +12,7 @@ v2 写的是「官方 Logo 借了『鲲』的意象、融合多种鲸鱼，主�
 | --- | --- |
 | 深度求索官方公众号《久等了，DeepSeek-VL2》，2024-12-13 | 「DeepSeek 吉祥物虎鲸」 |
 | USPTO 图形商标 99021615，注册号 8074762（2025-12-23） | “The mark consists of an orca or killer whale design.” |
-| CIPO 商标申请 2383306（2025-02-28） | 申请名「Killer Whale Design」 |
+| CIPO 商标申请 2383306（2025-02-28 递交，审查中） | 申请名「Killer Whale Design」 |
 
 所以「蓝鲸」不是官方叫法，是网友看它通体蓝色叫出来的；官方是把虎鲸设计成了蓝色。两边不冲突，但顺序不能倒过来写。
 

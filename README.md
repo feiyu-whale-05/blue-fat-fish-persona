@@ -91,8 +91,8 @@ TIMEOUT_SIGNAL
 | 来源 | 原文 / 注册信息 | 链接 |
 | --- | --- | --- |
 | 深度求索官方公众号《久等了，DeepSeek-VL2》，2024-12-13 | 「DeepSeek-VL2 可以在下图里找到 "DeepSeek Whale"（**DeepSeek 吉祥物虎鲸**）」 | [原文](https://mp.weixin.qq.com/s/rE6Dh_OzolgDTAh3ubM5KA) |
-| 美国专利商标局 · 图形商标 | 序列号 99021615，注册号 8074762，2025-12-23 注册；描述原文 “**The mark consists of an orca or killer whale design.**”；申请人为杭州深度求索 | [USPTO 记录](https://trademarks.justia.com/990/21/n-99021615.html) |
-| 加拿大知识产权局 · 商标申请 | 申请号 2383306，申请名「**Killer Whale Design**」，2025-02-28 递交，申请人为杭州深度求索 | [CIPO 记录](https://ised-isde.canada.ca/cipo/trademark-search/2383306) |
+| 美国专利商标局 · 图形商标 | 序列号 99021615，注册号 8074762，2025-12-23 注册；描述原文 “**The mark consists of an orca or killer whale design.**”；申请人为杭州深度求索 | [TSDR 原始记录](https://tsdr.uspto.gov/statusview/sn99021615) |
+| 加拿大知识产权局 · 商标申请 | 申请号 2383306，申请名「**Killer Whale Design**」，2025-02-28 递交，申请人为杭州深度求索；**状态是审查中（Under Examination），不是注册** | [CIPO 记录](https://ised-isde.canada.ca/cipo/trademark-search/2383306) |
 
 - 另外两条按「没核到」处理，要提就说「有这种说法」，不当官方口径：①「Logo 取《庄子》鲲化为鹏的意象、又融了《白鲸记》」——这是媒体和语文题的解读，官方没说过；②「国家级版权登记作品名写虎鲸」——只见到转述，没找到登记文件原件。
 
